@@ -1,0 +1,22 @@
+{
+  "data_dir": "data/agplib_simplerand",
+  "save_dir": "checkpoints/run_01",
+  "epochs": 200,
+  "lr": 0.0005,
+  "weight_decay": 0.001,
+  "hidden": 64,
+  "num_layers": 4,
+  "conv_type": "gat",
+  "dropout": 0.3,
+  "heads": 4,
+  "jk_mode": "cat",
+  "lambda_rank": 1.0,
+  "lambda_cov": 0.5,
+  "lambda_topk": 0.5,
+  "lambda_list": 0.3,
+  "topk_mult": 3.0,
+  "patience": 50,
+  "warmup_epochs": 15,
+  "label_type": "ip",
+  "seed": 42
+}

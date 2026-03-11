@@ -1,0 +1,20 @@
+# Core
+numpy>=1.24
+scipy>=1.10
+shapely>=2.0
+
+# GNN
+torch>=2.0
+torch-geometric>=2.4
+torch-scatter
+torch-sparse
+
+# Optimization
+PuLP>=2.7
+
+# Visualization (optional)
+matplotlib>=3.7
+networkx>=3.0
+
+# Analysis (optional)
+scikit-learn>=1.3
